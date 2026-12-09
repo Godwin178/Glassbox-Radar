@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glassbox Radar — Solana Long-Tail Token Safety</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>🔍 Glassbox Radar</h1>
+    <p>See through any new Solana token before you touch it.</p>
+  </div>
+  <span class="attribution">Data by CoinGecko API</span>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Token X-Ray</h2>
+    <p class="hint">Paste any Solana mint address. We pull its live CoinGecko data and show the risk signals — with the reasons, not just a number.</p>
+    <form id="xray-form">
+      <input id="mint" type="text" placeholder="Mint address, e.g. So11111111111111111111111111111111111111112" autocomplete="off" spellcheck="false">
+      <button type="submit">X-Ray it</button>
+    </form>
+    <div id="dossier"></div>
+  </section>
+
+  <section class="card">
+    <div class="row-head">
+      <h2>New Pool Radar — Solana</h2>
+      <span id="updated" class="hint"></span>
+    </div>
+    <div id="radar"><p class="hint">Loading the newest pools…</p></div>
+  </section>
+
+  <section class="card">
+    <h2>Trending Pools (24h)</h2>
+    <div id="trending"><p class="hint">Loading…</p></div>
+  </section>
+</main>
+
+<footer>
+  <p>The Glassbox Score is computed by Glassbox from CoinGecko API data — it is our own score, not a CoinGecko field, and it is not financial advice. Always verify on-chain before trading.</p>
+  <p>Data by CoinGecko API · Built on Solana · Glassbox Radar</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

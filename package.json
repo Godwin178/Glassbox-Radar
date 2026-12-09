@@ -1,0 +1,1 @@
+{"description":"Glassbox Radar — Solana long-tail token safety & discovery radar, powered by the CoinGecko API. Built for the Superteam Earn Long Tail hackathon.","engines":{"node":">=18"},"license":"MIT","name":"glassbox-radar","scripts":{"dev":"node server.js","start":"node server.js"},"type":"module","version":"1.0.0"}
