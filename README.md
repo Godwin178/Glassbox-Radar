@@ -10,11 +10,17 @@ Built for the **Superteam Earn Long Tail hackathon (CoinGecko API × Superteam)*
 
 ## Screenshots
 
-_Add before submitting (see `docs/screenshot-shotlist.md`):_
+**New Pool Radar streaming live Solana pools**
 
-1. `docs/screenshots/1-radar.png` — New Pool Radar streaming live Solana pools
-2. `docs/screenshots/2-xray-sol.png` — Token X-Ray of Wrapped SOL (score 80, reasons listed)
-3. `docs/screenshots/3-xray-new-token.png` — Token X-Ray of a minutes-old token from the radar
+![New Pool Radar](docs/screenshots/1-radar.png)
+
+**Token X-Ray of Wrapped SOL (Glassbox Score 80, reasons listed)**
+
+![Token X-Ray of Wrapped SOL](docs/screenshots/2-xray-sol.png)
+
+**Token X-Ray of a minutes-old token from the radar**
+
+![Token X-Ray of a new token](docs/screenshots/3-xray-new-token.png)
 
 ## Setup
 
